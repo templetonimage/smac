@@ -8,19 +8,19 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SMAC Round 4 — The Final Round of 2026 · Social Media Accountability Challenge</title>
-  <meta name="description" content="Round 4 of the Social Media Accountability Challenge is open now — the final round of 2026. 90 days of structured posting, community accountability, and cash prizes. SMAC, WAC, and AAC unify January 1, 2027.">
+  <title>SMAC Q1 2027 · Registration Open · Social Media Accountability Challenge</title>
+  <meta name="description" content="Q1 2027 registration is open for the Social Media Accountability Challenge, January 1 to March 31. 90 days of structured posting, community accountability, and cash prizes. Registration closes January 5.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.joinsmac.com/">
-  <meta property="og:title" content="SMAC 2026 — Social Media Accountability Challenge">
-  <meta property="og:description" content="Round 4 of the Social Media Accountability Challenge is open now — the final round of 2026. 90 days of structured posting, community accountability, and cash prizes. SMAC, WAC, and AAC unify January 1, 2027.">
+  <meta property="og:title" content="SMAC 2027 · Social Media Accountability Challenge">
+  <meta property="og:description" content="Q1 2027 registration is open for the Social Media Accountability Challenge, January 1 to March 31. 90 days of structured posting, community accountability, and cash prizes. Registration closes January 5.">
   <meta property="og:image" content="https://joinsmac.com/smac-round4-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:site_name" content="SMAC — Social Media Accountability Challenge">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SMAC 2026 — Social Media Accountability Challenge">
-  <meta name="twitter:description" content="Round 4 of the Social Media Accountability Challenge is open now — the final round of 2026. 90 days of structured posting, community accountability, and cash prizes. SMAC, WAC, and AAC unify January 1, 2027.">
+  <meta name="twitter:title" content="SMAC 2027 · Social Media Accountability Challenge">
+  <meta name="twitter:description" content="Q1 2027 registration is open for the Social Media Accountability Challenge, January 1 to March 31. 90 days of structured posting, community accountability, and cash prizes. Registration closes January 5.">
   <meta name="twitter:image" content="https://joinsmac.com/smac-round4-preview.jpg">
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <style>
@@ -445,7 +445,20 @@
     .cookie-btn.accept { background: var(--accent); color: var(--black); border-color: var(--accent); font-weight: 600; }
     .cookie-btn:hover { color: var(--white); border-color: var(--muted); }
     .cookie-btn.accept:hover { color: var(--black); opacity: .9; }
-  </style>
+  
+/* Q1 2027 registration state */
+.q1-closed{display:none !important;}
+body.q1-reg-closed .q1-open{display:none !important;}
+body.q1-reg-closed .q1-closed{display:revert !important;}
+body.q1-reg-closed #q1-bar{display:none !important;}
+.q1-closed-note{text-align:center;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-muted);margin:0;}
+.q1-bundle{margin:32px auto 0;max-width:760px;border:1px solid var(--border);border-radius:14px;padding:28px;text-align:center;}
+.q1-bundle-tag{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;}
+.q1-bundle h3{margin:0 0 10px;}
+.q1-bundle p{margin:0 auto 20px;max-width:560px;}
+.q1-sprint-line{text-align:center;margin:18px auto 0;max-width:620px;font-size:.95rem;}
+.q1-sprint-line a{color:var(--accent);}
+</style>
 <!-- Meta Pixel: consent-gated, does NOT fire until the cookie banner is accepted (or a prior "accepted" choice is found in localStorage). See consent script near the closing </body> tag. -->
 <script>
 var BRAND = 'SMAC';
@@ -467,72 +480,28 @@ function loadMetaPixel() {
 <!-- End Meta Pixel Code -->
 </head>
 <body>
-<!-- BFCM 2026 Accountability Bundle: sticky banner + popup. Auto-hides after Mon Nov 30, 11:59 PM ET. Safe to delete after. -->
+<!-- Q1 2027 registration bar. Shows while Q1 registration is open (see Q1 state script near the end of the page). -->
 <style>
-#bfcm-bundle-bar{display:none;position:sticky;top:0;z-index:1000;background:#0d0d0d;border-bottom:2px solid #5B84A3;padding:11px 20px;text-align:center;font-family:'Inter',sans-serif;font-size:.95rem;line-height:1.45;color:#f0ece0;}
-#bfcm-bundle-bar .bb-tag{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#0d0d0d;background:#5B84A3;padding:3px 8px;border-radius:4px;margin-right:10px;white-space:nowrap;}
-#bfcm-bundle-bar a{color:#5B84A3;font-weight:600;text-decoration:none;white-space:nowrap;margin-left:8px;}
-#bfcm-bundle-bar a:hover{text-decoration:underline;}
-#bfcm-bundle-bar .bb-short{display:none;}
-@media (max-width:700px){#bfcm-bundle-bar .bb-long{display:none;}#bfcm-bundle-bar .bb-short{display:inline;}#bfcm-bundle-bar{font-size:.9rem;padding:10px 14px;}}
-#bfcm-pop{display:none;position:fixed;inset:0;z-index:100000;background:rgba(13,13,13,.62);align-items:center;justify-content:center;padding:20px;}
-#bfcm-pop.open{display:flex;}
-#bfcm-pop .bp-card{position:relative;background:#fdfbf6;color:#17140f;max-width:480px;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);font-family:'Inter',sans-serif;max-height:92vh;overflow-y:auto;}
-#bfcm-pop .bp-top{background:#0d0d0d;color:#5B84A3;font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:14px 28px;border-bottom:2px solid #5B84A3;}
-#bfcm-pop .bp-body{padding:28px;}
-#bfcm-pop h2{font-family:'Sora',sans-serif;font-weight:700;font-size:1.75rem;line-height:1.2;margin:0 0 10px;color:#17140f;}
-#bfcm-pop p{font-size:1.02rem;line-height:1.65;margin:0 0 16px;color:#3d3a33;}
-#bfcm-pop ul{list-style:none;margin:0 0 18px;padding:0;border-top:1px solid #e3ddd0;}
-#bfcm-pop li{padding:11px 0;border-bottom:1px solid #e3ddd0;font-size:1rem;color:#17140f;}
-#bfcm-pop li span{color:#6f6a60;font-size:.9rem;margin-left:6px;}
-#bfcm-pop .bp-price{font-family:'Sora',sans-serif;font-size:1.5rem;font-weight:700;color:#17140f;margin:0 0 6px;}
-#bfcm-pop .bp-price small{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#6f6a60;font-weight:400;margin-left:8px;}
-#bfcm-pop .bp-cta{display:block;text-align:center;background:#5B84A3;color:#0d0d0d;font-weight:700;font-size:1.02rem;text-decoration:none;padding:15px 20px;border-radius:8px;margin:18px 0 12px;}
-#bfcm-pop .bp-later{display:block;width:100%;background:none;border:0;color:#6f6a60;font-size:.9rem;cursor:pointer;padding:4px;font-family:'Inter',sans-serif;}
-#bfcm-pop .bp-note{font-size:.88rem;color:#6f6a60;margin:0;}
-#bfcm-pop .bp-note a{color:#17140f;}
-#bfcm-pop .bp-x{position:absolute;top:6px;right:12px;background:none;border:0;color:#bdb6a8;font-size:28px;line-height:1;cursor:pointer;}
+#q1-bar{display:block;position:sticky;top:0;z-index:1000;background:#0d0d0d;border-bottom:2px solid #5B84A3;padding:11px 20px;text-align:center;font-family:'Inter',sans-serif;font-size:.95rem;line-height:1.45;color:#f0ece0;}
+#q1-bar .bb-tag{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#0d0d0d;background:#5B84A3;padding:3px 8px;border-radius:4px;margin-right:10px;white-space:nowrap;}
+#q1-bar a{color:#5B84A3;font-weight:600;text-decoration:none;white-space:nowrap;margin-left:8px;}
+#q1-bar a:hover{text-decoration:underline;}
+#q1-bar .bb-short{display:none;}
+@media (max-width:700px){#q1-bar .bb-long{display:none;}#q1-bar .bb-short{display:inline;}#q1-bar{font-size:.9rem;padding:10px 14px;}}
 </style>
-<div id="bfcm-bundle-bar"><span class="bb-tag">BFCM Weekend</span><span class="bb-long">The Accountability Bundle: SMAC + WAC + AAC, 3 months for $147. Save $34, ends Monday 11:59 PM ET.</span><span class="bb-short">All 3 challenges for $147. Save $34.</span><a href="https://buy.stripe.com/fZu4gzdq30sD99Q1OFbo40t">Get the bundle &rarr;</a></div>
-<div id="bfcm-pop" role="dialog" aria-modal="true" aria-label="Accountability Bundle offer">
-  <div class="bp-card">
-    <button class="bp-x" aria-label="Close">&times;</button>
-    <div class="bp-top">BFCM Weekend · Ends Mon 11:59 PM ET</div>
-    <div class="bp-body">
-      <h2>All three challenges. One checkout.</h2>
-      <p>Lock in your January seats before public registration opens Dec 15.</p>
-      <ul>
-        <li>January SMAC round<span>social</span></li>
-        <li>January WAC round<span>website</span></li>
-        <li>3 months of AAC<span>ads</span></li>
-      </ul>
-      <div class="bp-price">$147<small>Save $34</small></div>
-      <a class="bp-cta" href="https://buy.stripe.com/fZu4gzdq30sD99Q1OFbo40t">Get the Bundle for $147</a>
-      <p class="bp-note">Join <a href="https://templetonimage.com/academy">Templeton Academy</a> by Dec 31 and the full $147 counts toward your founders membership.</p>
-      <button class="bp-later">Maybe later</button>
-    </div>
-  </div>
-</div>
+<div id="q1-bar" class="q1-open"><span class="bb-tag">Q1 2027</span><span class="bb-long">Registration is open for the January round. Closes January 5, 11:59 PM ET.</span><span class="bb-short">Q1 registration closes Jan 5.</span><a href="#pricing">Join &rarr;</a></div>
 <script>(function(){
-  if(new Date()>=new Date('2026-12-01T04:59:00Z'))return;
-  var bar=document.getElementById('bfcm-bundle-bar'),pop=document.getElementById('bfcm-pop');
-  bar.style.display='block';
-  function fit(){var h=bar.offsetHeight,nav=document.querySelector('nav'),mm=document.getElementById('mobileMenu');
+  var bar=document.getElementById('q1-bar');
+  function fit(){if(getComputedStyle(bar).display==='none')return;var h=bar.offsetHeight,nav=document.querySelector('nav'),mm=document.getElementById('mobileMenu');
     if(nav&&getComputedStyle(nav).position==='sticky')nav.style.top=h+'px';
     if(mm&&nav)mm.style.top=(h+nav.offsetHeight)+'px';}
-  window.addEventListener('load',fit);window.addEventListener('resize',fit);fit();
-  function close(){pop.classList.remove('open');}
-  pop.querySelector('.bp-x').onclick=close;pop.querySelector('.bp-later').onclick=close;
-  pop.addEventListener('click',function(e){if(e.target===pop)close();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-  var seen=false;try{seen=sessionStorage.getItem('bfcmPopSeen')==='1';}catch(e){}
-  if(!seen)setTimeout(function(){pop.classList.add('open');try{sessionStorage.setItem('bfcmPopSeen','1');}catch(e){}},5000);
+  window.addEventListener('load',fit);window.addEventListener('resize',fit);
 })();</script>
 
 
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">SMAC <span>2026</span></a>
+  <a href="#" class="nav-logo">SMAC <span>2027</span></a>
   <div class="nav-links">
     <a href="#how-it-works" class="nav-link">How It Works</a>
     <a href="#pro-features" class="nav-link">Pro</a>
@@ -542,7 +511,7 @@ function loadMetaPixel() {
   </div>
   <div style="display:flex; align-items:center; gap:12px;">
     <a href="https://app.joinsmac.com" class="nav-login" target="_blank" rel="noopener">Member Login</a>
-    <a href="https://buy.stripe.com/00w14n2Lp4ITfye50Rbo40j" class="nav-cta">Join SMAC</a>
+    <a href="#pricing" class="nav-cta">Join SMAC</a>
     <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -557,20 +526,20 @@ function loadMetaPixel() {
   <a href="#compare" class="mobile-nav-link">Compare</a>
   <a href="#pricing" class="mobile-nav-link">Pricing</a>
   <a href="#faq" class="mobile-nav-link">FAQ</a>
-  <a href="https://buy.stripe.com/00w14n2Lp4ITfye50Rbo40j" class="mobile-join">Join SMAC →</a>
+  <a href="#pricing" class="mobile-join">Join SMAC →</a>
   <a href="https://app.joinsmac.com" class="mobile-login" target="_blank" rel="noopener">Member Login</a>
 </div>
 
 <!-- HERO -->
 <section class="hero">
-  <p class="hero-kicker fade-up"><span class="live-dot"></span> Round 4 Registration Open · The Final Round of 2026</p>
+  <p class="hero-kicker fade-up"><span class="live-dot"></span> <span class="q1-open">Q1 2027 Registration Open · Closes January 5</span><span class="q1-closed">Q1 2027 Is Underway · Registration Closed</span></p>
   <h1 class="fade-up delay-1">Stop Starting Over.<br>Start <em>Showing Up.</em></h1>
   <p class="hero-sub fade-up delay-2">The <strong>Social Media Accountability Challenge</strong> turns sporadic posting into a real, consistent habit inside a supportive community of fellow founders — in just 90 days. Built for solopreneurs who know they should be showing up online but keep falling off by themselves.</p>
   <div class="hero-actions fade-up delay-3">
     <a href="#pricing" class="btn-primary">Join SMAC</a>
     <a href="#how-it-works" class="btn-ghost">See how it works ↓</a>
   </div>
-  <p class="hero-note fade-up delay-4">Round 4 · October–December 2026 &nbsp;·&nbsp; $45 Base / $65 Pro</p>
+  <p class="hero-note fade-up delay-4">Q1 2027 · January–March &nbsp;·&nbsp; $45 Base / $65 Pro</p>
   <div class="hero-ui fade-up delay-4">
     <div class="ui-panel">
       <div class="ui-panel-header">
@@ -660,7 +629,7 @@ function loadMetaPixel() {
         <div class="step-num">01</div>
         <div>
           <h4>Join SMAC</h4>
-          <p>Registration is open now. Grab your spot before Round 4 starts October 1, 2026 — the final round of 2026.</p>
+          <p>Registration is open through January 5. The Q1 round starts January 1, 2027, on the same schedule as WAC and AAC.</p>
         </div>
       </div>
       <div class="plan-step">
@@ -746,21 +715,21 @@ function loadMetaPixel() {
 <section class="section">
   <div class="container">
     <div class="section-header">
-      <span class="tag">Round 4 Roadmap</span>
+      <span class="tag">Q1 2027 Roadmap</span>
       <h2>Your 90-Day Plan</h2>
       <p>Requirements ramp up each month so you build the habit before you build the volume.</p>
     </div>
     <div class="month-grid">
       <div class="month-card">
-        <div class="month-label">Month 1<br>October</div>
+        <div class="month-label">Month 1<br>January</div>
         <div>
           <h4>Build the Habit</h4>
-          <p>Ease back in. Get oriented, reconnect with the community, and find your rhythm. One post a week is the bar — clear it every time.</p>
+          <p>Start the year in motion. Get oriented, meet the community, and find your rhythm. One post a week is the bar — clear it every time.</p>
         </div>
         <div class="month-req">Min: <strong>1 post / week</strong></div>
       </div>
       <div class="month-card">
-        <div class="month-label">Month 2<br>November</div>
+        <div class="month-label">Month 2<br>February</div>
         <div>
           <h4>Pick Up the Pace</h4>
           <p>Double your output. Start learning what your audience responds to and refine your content mix.</p>
@@ -768,7 +737,7 @@ function loadMetaPixel() {
         <div class="month-req">Min: <strong>2 posts / week</strong></div>
       </div>
       <div class="month-card">
-        <div class="month-label">Month 3<br>December</div>
+        <div class="month-label">Month 3<br>March</div>
         <div>
           <h4>Full Send</h4>
           <p>This is where compound consistency kicks in. Finish strong — All-Star status is on the line.</p>
@@ -815,11 +784,11 @@ function loadMetaPixel() {
     <div class="section-header">
       <span class="tag">Choose Your Path</span>
       <h2>Simple, Honest Pricing</h2>
-      <p>Round 4 is open now and runs October 1 – December 31, 2026 — the final round of the year. Choose your path: SMAC to build the habit, or SMAC Pro to make it count.</p>
+      <p>The Q1 round runs January 1 to March 31, 2027. Registration closes January 5. Choose your path: SMAC to build the habit, or SMAC Pro to make it count.</p>
     </div>
     <div class="pricing-grid">
       <div class="pricing-card">
-        <div class="price-round">SMAC — Round 4</div>
+        <div class="price-round">SMAC · Q1 2027</div>
         <div class="price-amt"><sup>$</sup>45</div>
         <div class="price-note">90-Day Access &nbsp;·&nbsp; ~$15/mo</div>
         <p class="price-desc">Build the habit. Show up consistently. Three months of accountability, community, and cash prize eligibility for less than one night out.</p>
@@ -831,11 +800,11 @@ function loadMetaPixel() {
           <li>Content strategy education w/ sources</li>
           <li>Eligible for end-of-round cash prizes</li>
         </ul>
-        <a href="https://buy.stripe.com/00w14n2Lp4ITfye50Rbo40j" class="btn-primary" style="width:100%; text-align:center; display:block;">Join SMAC</a>
+        <a href="https://buy.stripe.com/14A7sLbhVdfpbhY78Zbo40u" class="btn-primary q1-open" style="width:100%; text-align:center; display:block;">Join SMAC →</a><p class="q1-closed q1-closed-note">Q1 registration is closed.</p>
       </div>
       <div class="pricing-card featured">
         <div class="pricing-badge-top">SMAC PRO</div>
-        <div class="price-round">SMAC Pro — Round 4</div>
+        <div class="price-round">SMAC Pro · Q1 2027</div>
         <div class="price-amt"><sup>$</sup>65</div>
         <div class="price-note">90-Day Access &nbsp;·&nbsp; ~$22/mo</div>
         <p class="price-desc">You've built the habit. Now make it count. Everything in SMAC, plus AI-powered tools built for founders who want to go deeper.</p>
@@ -847,9 +816,16 @@ function loadMetaPixel() {
           <li>Analytics Snapshot with chart visualization</li>
           <li>SMS deadline reminders</li>
         </ul>
-        <a href="https://buy.stripe.com/3cI6oHbhVgrB85MeBrbo40k" class="btn-primary" style="width:100%; text-align:center; display:block; background:var(--accent); border-color:var(--accent); color:var(--black);">Buy SMAC</a>
+        <a href="https://buy.stripe.com/8x27sLdq3dfp2LsgJzbo40v" class="btn-primary q1-open" style="width:100%; text-align:center; display:block; background:var(--accent); border-color:var(--accent); color:var(--black);">Join SMAC Pro →</a><p class="q1-closed q1-closed-note">Q1 registration is closed.</p>
       </div>
     </div>
+    <div class="q1-bundle q1-open">
+      <div class="q1-bundle-tag">The Accountability Bundle</div>
+      <h3>SMAC + WAC + AAC for Q1 2027</h3>
+      <p>Social, website, and ads on one schedule. All three challenges, January to March, in one checkout. <strong>$147, save $34</strong> versus joining each one separately.</p>
+      <a href="https://buy.stripe.com/fZu4gzdq30sD99Q1OFbo40t" class="btn-primary" style="background:var(--accent); border-color:var(--accent); color:var(--black);">Get the Bundle →</a>
+    </div>
+    <p class="q1-sprint-line q1-open">Not sure yet? Try the <a href="https://theaccountabilityco.com/sprint/">free 2-week Systems Sprint</a>, January 1 to 14. Join a full challenge after and your 2 weeks are credited.</p>
     <p class="revenue-note"><strong>The prizes grow with the community:</strong> the more people who join SMAC, the bigger the cash prizes get — for everyone. Invite a friend, grow the reward.</p>
   </div>
 </section>
@@ -905,8 +881,8 @@ function loadMetaPixel() {
       </div>
     </div>
     <div class="pro-cta-row">
-      <a href="https://buy.stripe.com/3cI6oHbhVgrB85MeBrbo40k" class="btn-primary" style="background:var(--accent); border-color:var(--accent); color:var(--black);">Buy SMAC</a>
-      <p class="pro-cta-note">One time · $65 introductory · October–December 2026<br>Everything in SMAC, plus every tool above</p>
+      <a href="https://buy.stripe.com/8x27sLdq3dfp2LsgJzbo40v" class="btn-primary q1-open" style="background:var(--accent); border-color:var(--accent); color:var(--black);">Join SMAC Pro →</a>
+      <p class="pro-cta-note">One time · $65 · January–March 2027<br>Everything in SMAC, plus every tool above</p>
     </div>
   </div>
 </section>
@@ -1121,17 +1097,17 @@ function loadMetaPixel() {
 <!-- 2027 TEASER -->
 <section class="stakes">
   <div class="stakes-inner">
-    <h3>The Final Round of 2026</h3>
-    <p>Round 4 is the last standalone SMAC round of the year — and the last time these challenges run on separate schedules. Starting <strong>January 1, 2027</strong>, SMAC, <a href="https://www.joinwac.com" style="color:var(--accent); text-decoration:none;">WAC</a> (Website Accountability Challenge), and <a href="https://jointheaac.com" style="color:var(--accent); text-decoration:none;">AAC</a> (Ad Accountability Challenge) all launch together under one unified Accountability Challenge Co. calendar. Get in now before this round closes for good.</p>
+    <h3>One Schedule. Three Challenges.</h3>
+    <p>Starting <strong>January 1, 2027</strong>, SMAC, <a href="https://www.joinwac.com" style="color:var(--accent); text-decoration:none;">WAC</a> (Website Accountability Challenge), and <a href="https://jointheaac.com" style="color:var(--accent); text-decoration:none;">AAC</a> (Ad Accountability Challenge) run on the same quarterly calendar. Take one, pair them up, or take all three with the Accountability Bundle.</p>
   </div>
 </section>
 
 <!-- FINAL CTA -->
 <section class="final-cta">
   <h2>Your Audience<br>Is Waiting.</h2>
-  <p>Round 4 is open now and runs October 1 – December 31, 2026 — the final round of 2026. Join before it closes for good.</p>
-  <a href="https://buy.stripe.com/00w14n2Lp4ITfye50Rbo40j" class="btn-primary" style="position:relative; z-index:1;">Join SMAC</a>
-  <p class="final-note">Round 4 · October–December 2026 &nbsp;·&nbsp; Already a member? <a href="https://app.joinsmac.com" style="color:var(--ink-muted);">Log in →</a></p>
+  <p><span class="q1-open">Q1 2027 runs January 1 to March 31. Registration closes January 5 at 11:59 PM ET.</span><span class="q1-closed">Q1 2027 is underway. The next round opens in March.</span></p>
+  <a href="#pricing" class="btn-primary q1-open" style="position:relative; z-index:1;">Join SMAC →</a><a href="https://app.joinsmac.com" class="btn-primary q1-closed" style="position:relative; z-index:1;">Visit →</a>
+  <p class="final-note">Q1 2027 · January–March &nbsp;·&nbsp; Already a member? <a href="https://app.joinsmac.com" style="color:var(--ink-muted);">Log in →</a></p>
   <div class="giveaway-box">
     <div class="giveaway-item"><div class="giveaway-amount">$400</div><div class="giveaway-label">Given Away</div></div>
     <div class="giveaway-divider"></div>
@@ -1143,8 +1119,8 @@ function loadMetaPixel() {
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">SMAC <span>2026</span></div>
-  <p>Social Media Accountability Challenge · Round 4 · 2026</p>
+  <div class="footer-logo">SMAC <span>2027</span></div>
+  <p>Social Media Accountability Challenge · Q1 2027</p>
   <p style="margin-top:12px;">
     <a href="https://joinsmac.com/contact.html">Contact</a>
     <span style="color:var(--border); margin:0 10px;">·</span>
@@ -1255,12 +1231,12 @@ function loadMetaPixel() {
   });
 </script>
 
-<!-- ROUND 4 REGISTRATION MODAL — restyled to new tokens, auto-open disabled (see script below) -->
+<!-- Q1 2027 REGISTRATION MODAL. Auto-open disabled (see script below) -->
 <div class="r3-overlay" id="r3Overlay" onclick="r3HandleOverlayClick(event)">
   <div class="r3-modal" role="dialog" aria-modal="true" aria-labelledby="r3Title">
     <button class="r3-close" onclick="closeR3Modal()" aria-label="Close">&times;</button>
-    <div class="r3-eyebrow">Registration Open · Final Round of 2026</div>
-    <h3 id="r3Title">Round 4 Starts <span class="accent">October 1</span></h3>
+    <div class="r3-eyebrow">Registration Open · Q1 2027</div>
+    <h3 id="r3Title">Q1 Starts <span class="accent">January 1</span></h3>
     <p class="r3-sub">90 days of structured posting, accountability, and community. New members welcome, past rounds can renew.</p>
     <div id="r3LiveBlock">
       <div class="r3-countdown-label">Registration closes in</div>
@@ -1270,33 +1246,27 @@ function loadMetaPixel() {
         <div class="r3-unit"><span class="r3-num" id="r3Mins">--</span><div class="r3-unit-label">Mins</div></div>
         <div class="r3-unit"><span class="r3-num" id="r3Secs">--</span><div class="r3-unit-label">Secs</div></div>
       </div>
-      <div class="r3-deadline" id="r3DeadlineLabel">Closes September 30, 2026 · 11:59 PM ET</div>
-      <a href="https://buy.stripe.com/00w14n2Lp4ITfye50Rbo40j" class="r3-btn r3-btn-primary">Join SMAC →</a>
-      <a href="https://buy.stripe.com/3cI6oHbhVgrB85MeBrbo40k" class="r3-btn r3-btn-secondary">Buy SMAC →</a>
+      <div class="r3-deadline" id="r3DeadlineLabel">Closes January 5, 2027 · 11:59 PM ET</div>
+      <a href="https://buy.stripe.com/14A7sLbhVdfpbhY78Zbo40u" class="r3-btn r3-btn-primary">Join SMAC →</a>
+      <a href="https://buy.stripe.com/8x27sLdq3dfp2LsgJzbo40v" class="r3-btn r3-btn-secondary">Join SMAC Pro →</a>
     </div>
     <div id="r3ClosedBlock" style="display:none;">
-      <div class="r3-closed-msg">Registration Extended</div>
-      <p class="r3-sub">Last chance — Round 4 registration closes October 7. Join before it closes for good.</p>
-      <button class="r3-btn r3-btn-primary" onclick="closeR3Modal(); document.getElementById('pricing').scrollIntoView({behavior:'smooth'});">Join SMAC →</button>
+      <div class="r3-closed-msg">Registration Closed</div>
+      <p class="r3-sub">Q1 2027 is underway. The next round opens in March.</p>
+      <a href="https://app.joinsmac.com" class="r3-btn r3-btn-primary">Visit →</a>
     </div>
-    <button class="r3-dismiss" onclick="closeR3Modal()">I've already joined Round 4</button>
+    <button class="r3-dismiss" onclick="closeR3Modal()">I've already joined Q1</button>
   </div>
 </div>
 
 <script>
-  // Round 4 registration modal. Auto-open on page load is DISABLED per current request.
-  // To re-enable auto-open later, uncomment the window 'load' listener at the bottom of this block.
-  // Primary deadline, then auto-rolls to the extended deadline once it passes — mirrors the
-  // same two-stage logic used in the app's renewal modal. No manual action needed when the
-  // grace window kicks in.
-  var R3_DEADLINE = new Date('2026-09-30T23:59:59-04:00').getTime();
-  var R3_DEADLINE_EXTENDED = new Date('2026-10-07T23:59:59-04:00').getTime();
+  // Q1 2027 registration modal. Auto-open on page load is DISABLED.
+  // To re-enable, uncomment the window 'load' listener at the bottom of this block.
+  var R3_DEADLINE = new Date('2027-01-05T23:59:59-05:00').getTime();
   var r3Interval = null;
 
   function r3ActiveDeadline() {
-    var now = Date.now();
-    if (now < R3_DEADLINE) return { ts: R3_DEADLINE, label: 'Closes September 30, 2026 · 11:59 PM ET' };
-    return { ts: R3_DEADLINE_EXTENDED, label: 'Closes October 7, 2026 · 11:59 PM ET' };
+    return { ts: R3_DEADLINE, label: 'Closes January 5, 2027 · 11:59 PM ET' };
   }
   function r3Pad(n) { return n < 10 ? '0' + n : '' + n; }
   function r3SetNum(id, val) {
@@ -1354,5 +1324,15 @@ function loadMetaPixel() {
   // window.addEventListener('load', function() { setTimeout(openR3Modal, 1200); });
 </script>
 
+<script>
+  // Q1 2027 registration state. Open until Jan 5, 11:59 PM ET.
+  // ?sprint=1 keeps the buy buttons visible for Sprint converts until Jan 18, 11:59 PM ET.
+  (function(){
+    var CLOSE = new Date('2027-01-05T23:59:59-05:00').getTime();
+    var SPRINT_CLOSE = new Date('2027-01-18T23:59:59-05:00').getTime();
+    var now = Date.now(), sprint = /[?&]sprint=1/.test(location.search);
+    if (now > CLOSE && !(sprint && now <= SPRINT_CLOSE)) document.body.classList.add('q1-reg-closed');
+  })();
+</script>
 </body>
 </html>
